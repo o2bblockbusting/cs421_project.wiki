@@ -23,7 +23,7 @@ H
 O Object - WIP  
 [[P Print|Printing Text]]  
 Q Quit  
-R Return  
+[[R Return|Functions]]  
 [[S String_T|Data Types]]  
 [[T True|Data Types]]  
 [[U Untrue|Data Types]]  
