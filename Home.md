@@ -15,7 +15,7 @@ F Function
 [[G Float_T|Data Types]]  
 H   
 I If  
-J Jump Out  
+[[J Jump Out|Jump Out]]  
 K Kontinue  
 [[L Long_T|Data Types]]  
 M Monologue  
