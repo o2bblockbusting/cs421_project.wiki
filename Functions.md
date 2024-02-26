@@ -1,4 +1,4 @@
-Functions are defined using a combination of the 'A', 'V', and 'F' keywords. Here is the general structure of a function definition, with square brackets being used to show what parts the user needs to fill in. Note that all white space shown is optional.  
+Functions are defined using a combination of the 'A', 'V', 'F', and 'R' keywords. The 'R' stands for return and is used inside the function to return a value. The other three characters are used at the start to define a function. Here is the general structure of a function definition, with square brackets being used to show what parts the user needs to fill in. Note that all white space shown is optional.  
 
 `A [function name] F [return type; ie B,C,D,G,N,L,O,S or nothing] V ([data type 1] [parameter 1], [data type 2] [parameter 2 etc]) Y [function body] Z`  
 
