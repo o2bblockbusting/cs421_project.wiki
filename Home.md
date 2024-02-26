@@ -6,7 +6,7 @@ This wiki will show you the basics of how to use the Sulfur programming language
 Note: Some letters currently have no functionality but may obtain functionality later  
 
 [[a-z_ Identifier|Identifiers]]  
-A Assign  
+[[A Assign|Assign]]  
 B Boolean_T  
 C Char_T  
 D Double_T  
