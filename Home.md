@@ -13,7 +13,7 @@ Note: Some letters currently have no functionality but may obtain functionality 
 [[E Else|Conditionals]]  
 [[F Function|Functions]]  
 [[G Float_T|Data Types]]  
-H   
+H - Currently Unused  
 [[I If|Conditionals]]  
 [[J Jump Out|Loop Flow Control]]  
 [[K Kontinue|Loop Flow Control]]  
@@ -33,11 +33,11 @@ X Execute - WIP
 [[Y Yet|Block Identifiers]]  
 [[Z Zenith|Block Identifiers]]  
 ! Not  
-@   
-\#  
-$   
+@ Currently Invalid  
+\# Currently Invalid 
+$ Currently Invalid  
 % Modulus  
-^   
+^ Currently Invalid  
 & And  
 \* Multiply  
 ( Left Parenthesis  
@@ -48,12 +48,12 @@ _ Identifier
 \+ Addition  
 < Less Than  
 \> Greater Than  
-?   
+? Currently Invalid  
 , Separator  
 . Decimal For Double/float  
-/  
-:  
-;  
+/ Currently Invalid 
+: Currently Invalid 
+; Currently Invalid 
 " String  
 ' Char  
 [ Left bracket  
@@ -61,7 +61,7 @@ _ Identifier
 { Left Brace  
 } Right Brace  
 ~ Property Accessor  
-`  
+` Currently Invalid 
 | Or  
 \ Esc Seq  
 
