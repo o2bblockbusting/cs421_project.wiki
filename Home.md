@@ -15,8 +15,8 @@ F Function
 [[G Float_T|Data Types]]  
 H   
 I If  
-[[J Jump Out|Jump Out]]  
-K Kontinue  
+[[J Jump Out|Loop Flow Control]]  
+[[K Kontinue|Loop Flow Control]]  
 [[L Long_T|Data Types]]  
 [[M Monologue|Monologue]]  
 [[N Integer|Data Types]]  
