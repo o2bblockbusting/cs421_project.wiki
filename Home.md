@@ -11,7 +11,7 @@ Note: Some letters currently have no functionality but may obtain functionality 
 [[C Char_T|Data Types]]  
 [[D Double_T|Data Types]]  
 E Else  
-F Function  
+[[F Function|Functions]]  
 [[G Float_T|Data Types]]  
 H   
 I If  
