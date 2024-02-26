@@ -65,5 +65,5 @@ _ Identifier
 | Or  
 \ Esc Seq  
 
-### Data Types:
+### [[Data Types|Data Types]]:
 Long L, Int N, Double D, Float G, String S, Char C, Bool B
