@@ -10,17 +10,17 @@ Note: Some letters currently have no functionality but may obtain functionality 
 [[B Boolean_T|Data Types]]  
 [[C Char_T|Data Types]]  
 [[D Double_T|Data Types]]  
-E Else  
+[[E Else|Conditionals]]  
 [[F Function|Functions]]  
 [[G Float_T|Data Types]]  
 H   
-I If  
+[[I If|Conditionals]]  
 [[J Jump Out|Loop Flow Control]]  
 [[K Kontinue|Loop Flow Control]]  
 [[L Long_T|Data Types]]  
 [[M Monologue|Monologue]]  
 [[N Integer|Data Types]]  
-O Object - NYI  
+O Object - WIP  
 P Print  
 Q Quit  
 R Return  
@@ -28,8 +28,8 @@ R Return
 [[T True|Data Types]]  
 [[U Untrue|Data Types]]  
 [[V Value|Assign]]  
-W While  
-X Execute  
+[[W While|Loops]]  
+X Execute - WIP  
 [[Y Yet|Block Identifiers]]  
 [[Z Zenith|Block Identifiers]]  
 ! Not  
