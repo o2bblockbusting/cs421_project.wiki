@@ -21,7 +21,7 @@ H
 [[M Monologue|Monologue]]  
 [[N Integer|Data Types]]  
 O Object - WIP  
-P Print  
+[[P Print|Printing Text]]  
 Q Quit  
 R Return  
 [[S String_T|Data Types]]  
