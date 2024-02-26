@@ -18,7 +18,7 @@ I If
 [[J Jump Out|Jump Out]]  
 K Kontinue  
 [[L Long_T|Data Types]]  
-M Monologue  
+[[M Monologue|Monologue]]  
 [[N Integer|Data Types]]  
 O Object - NYI  
 P Print  
