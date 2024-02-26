@@ -34,7 +34,7 @@ X Execute - WIP
 [[Z Zenith|Block Identifiers]]  
 ! Not  
 @ Currently Invalid  
-\# Currently Invalid 
+\# Currently Invalid  
 $ Currently Invalid  
 % Modulus  
 ^ Currently Invalid  
@@ -48,12 +48,12 @@ _ Identifier
 \+ Addition  
 < Less Than  
 \> Greater Than  
-? Currently Invalid  
+? Currently Invalid   
 , Separator  
 . Decimal For Double/float  
-/ Currently Invalid 
-: Currently Invalid 
-; Currently Invalid 
+/ Currently Invalid  
+: Currently Invalid  
+; Currently Invalid  
 " String  
 ' Char  
 [ Left bracket  
@@ -61,7 +61,7 @@ _ Identifier
 { Left Brace  
 } Right Brace  
 ~ Property Accessor  
-` Currently Invalid 
+` Currently Invalid  
 | Or  
 \ Esc Seq  
 
