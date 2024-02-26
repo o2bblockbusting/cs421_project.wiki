@@ -30,8 +30,8 @@ R Return
 [[V Value|Assign]]  
 W While  
 X Execute  
-Y Yet  
-Z Zenith  
+[[Y Yet|Block Identifiers]]  
+[[Z Zenith|Block Identifiers]]  
 ! Not  
 @   
 \#  
