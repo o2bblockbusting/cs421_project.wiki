@@ -7,27 +7,27 @@ Note: Some letters currently have no functionality but may obtain functionality 
 
 [[a-z_ Identifier|Identifiers]]  
 [[A Assign|Assign]]  
-B Boolean_T  
-C Char_T  
-D Double_T  
+[[B Boolean_T|Data Types]]  
+[[C Char_T|Data Types]]  
+[[D Double_T|Data Types]]  
 E Else  
 F Function  
-G Float_T  
+[[G Float_T|Data Types]]  
 H   
 I If  
 J Jump Out  
 K Kontinue  
-L Long_T  
+[[L Long_T|Data Types]]  
 M Monologue  
-N Int  
+[[N Integer|Data Types]]  
 O Object - NYI  
 P Print  
 Q Quit  
 R Return  
-S String_T  
-T True  
-U Untrue  
-V Value  
+[[S String_T|Data Types]]  
+[[T True|Data Types]]  
+[[U Untrue|Data Types]]  
+[[V Value|Assign]]  
 W While  
 X Execute  
 Y Yet  
