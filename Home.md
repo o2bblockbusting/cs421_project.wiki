@@ -5,7 +5,7 @@ This wiki will show you the basics of how to use the Sulfur programming language
 # Token List
 Note: Some letters currently have no functionality but may obtain functionality later  
 
-[[[a-z_] Identifier|Indentifiers]]  
+[[a-z_ Identifier|Identifiers]]  
 A Assign  
 B Boolean_T  
 C Char_T  
