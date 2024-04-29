@@ -1,0 +1,2 @@
+# What does the parser do?
+The parser converts a list of sequential tokens into a tree of expressions that can be easily understood and executed by an interpreter. There are different types of expressions like conditionals, loops, literal, variables, etc. that represent different parts of the program structure. The parsing stage is also where any syntax errors are caught and displayed to the user. The parser is written in Java like the rest of the program with no external dependencies.
