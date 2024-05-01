@@ -7,8 +7,8 @@ D -> Double Precision Float
 G -> Floating Point Value    (Note: The 'F' control character is reserved for functions)  
 L -> Long integer  
 N -> Integer   (Note: The 'I' control character is reserved for conditionals)  
-O -> Object   (WIP)  
 S -> String  
+[]/{} -> [[ArrayList|Arrays]]
 
 Boolean values each have their own control character:  
 T -> True  
