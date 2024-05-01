@@ -52,11 +52,11 @@ _ Identifier
 ; Currently Invalid  
 " String  
 ' Char  
-[ Left bracket  
-] Right bracket  
-{ Left Brace  
-} Right Brace  
-~ Property Accessor  
+[[ [ Left bracket|Arrays]]  
+[[ ] Right bracket|Arrays]]  
+[[ { Left Brace|Arrays]]  
+[[ } Right Brace|Arrays]]  
+[[ ~ Property Accessor|Arrays]]  
 ` Currently Invalid  
 | Or  
 \ Esc Seq  
